@@ -1,0 +1,385 @@
+{
+  "storitve": [
+    {
+      "id": "1",
+      "naziv": "Osnovni tečaj RC letenja za začetnike",
+      "opis": "Celovit uvod v radijsko vodeno letenje na letališču Moškanjci. Pod vodstvom mentorja spoznate osnove aerodinamike, upravljanje krmilnih površin in varno letenje v sistemu učitelj–učenec.",
+      "kategorija": "Šola letenja",
+      "cena": 45,
+      "slika": "/images/sola-letenja.svg",
+      "razpolozljivost": true,
+      "prostaMesta": 5,
+      "trajanje": "3 ure",
+      "tezavnost": "Začetniki",
+      "tipZrakoplova": "Šolski RC trener (EPO)",
+      "termin": "Sobota, 23. 5. 2026 ob 09:00",
+      "lokacija": "Letališče Moškanjci",
+      "mentor": "Miha Plajnšek, mentor modelarstva",
+      "vkljuceno": [
+        "Uporaba šolskega RC modela in dvojnega oddajnika",
+        "Kratka priprava na računalniškem simulatorju",
+        "Varnostni pregled modela pred poletom",
+        "Uvodno potrdilo o opravljeni uri"
+      ]
+    },
+    {
+      "id": "2",
+      "naziv": "Osnovni tečaj jadralnega letenja",
+      "opis": "Teoretični in praktični uvod v jadralno letenje z inštruktorjem za nove člane sekcije. Obsega seznanitev s kokpitom, delovanje zračnih zavor in pripravo na vzlet z vitlom.",
+      "kategorija": "Šola letenja",
+      "cena": 90,
+      "slika": "/images/tandem-polet.svg",
+      "razpolozljivost": true,
+      "prostaMesta": 4,
+      "trajanje": "4 ure",
+      "tezavnost": "Začetniki",
+      "tipZrakoplova": "Dvosedežno jadralno letalo ASK-21",
+      "termin": "Nedelja, 24. 5. 2026 ob 08:30",
+      "lokacija": "Letališče Moškanjci",
+      "mentor": "Marko Novak, inštruktor jadralnega letenja",
+      "vkljuceno": [
+        "Teoretična predpriprava in vremenska analiza",
+        "Dva šolska vzleta z vitlom v spremstvu inštruktorja",
+        "Uporaba zaščitnega padala in klubske opreme",
+        "Povratna informacija in načrt nadaljnjega šolanja"
+      ]
+    },
+    {
+      "id": "3",
+      "naziv": "Seminar termičnega jadranja in branja vremena",
+      "opis": "Poglobljena predavalna delavnica o nastanku termičnih stebrov, prepoznavanju kumulusov in izogibanju hladnim spustnim tokom. Namenjena je pilotom RC jadralcev in pravih jadralnih letal.",
+      "kategorija": "Šola letenja",
+      "cena": 0,
+      "slika": "/images/termika-seminar.svg",
+      "razpolozljivost": true,
+      "prostaMesta": 12,
+      "trajanje": "2 uri",
+      "tezavnost": "Vsi nivoji",
+      "tipZrakoplova": "RC jadralec F5J / Jadralno letalo",
+      "termin": "Četrtek, 28. 5. 2026 ob 18:00",
+      "lokacija": "Klubska učilnica Moškanjci",
+      "mentor": "Tomaž Kovač, vodja šole jadranja",
+      "vkljuceno": [
+        "Interaktivna predstavitev z dejanskimi primeri iz Podravja",
+        "Tiskani povzetek pravil varnega doleta",
+        "Vprašanja in razprava z izkušenimi piloti"
+      ]
+    },
+    {
+      "id": "4",
+      "naziv": "Individualni trening akrobatskega letenja 3D in F3A",
+      "opis": "Napredni trening za pilote, ki že obvladajo samostojen vzlet in pristanek. Vadili boste natančne lupinge, valjke, lete na hrbtu in nadzor v režimu hover ob sprotni korekciji mentorja.",
+      "kategorija": "Šola letenja",
+      "cena": 75,
+      "slika": "/images/akrobacije-3d.svg",
+      "razpolozljivost": false,
+      "prostaMesta": 0,
+      "trajanje": "2 uri",
+      "tezavnost": "Napredni piloti",
+      "tipZrakoplova": "3D akrobatski model",
+      "termin": "Sobota, 30. 5. 2026 ob 14:00",
+      "lokacija": "Modelarska steza Moškanjci",
+      "mentor": "Luka Vidmar, tekmovalec F3A",
+      "vkljuceno": [
+        "Analiza nastavitev odklonov in eksponentov na oddajniku",
+        "Osebni načrt vaj za posamezne figure",
+        "Video analiza ključnih manevrov na tleh"
+      ]
+    },
+    {
+      "id": "5",
+      "naziv": "RC delavnica: gradnja krila iz balze",
+      "opis": "Praktična delavnica sestavljanja reber, nosilcev in natančnega brušenja aeroprofila. Naučili se boste tudi osnov prekrivanja krila z likalno folijo in preverjanja težišča.",
+      "kategorija": "Delavnice",
+      "cena": 35,
+      "slika": "/images/delavnica-balza.svg",
+      "razpolozljivost": true,
+      "prostaMesta": 6,
+      "trajanje": "4 ure",
+      "tezavnost": "Srednje zahtevno",
+      "tipZrakoplova": "Kompozitni in balza modeli",
+      "termin": "Sreda, 3. 6. 2026 ob 17:00",
+      "lokacija": "Klubska delavnica Moškanjci",
+      "mentor": "Janez Horvat, mojster gradnje",
+      "vkljuceno": [
+        "Komplet balzinih reber in smrekovih letvic",
+        "Lepilo za les, brusni papir in uporaba orodja",
+        "Tiskani načrt osnovnega jadralnega krila"
+      ]
+    },
+    {
+      "id": "6",
+      "naziv": "Delavnica elektronike: ESC, servo in LiPo baterije",
+      "opis": "Spoznajte pravilno spajkanje konektorjev, nastavljanje krmilnikov obratov (ESC) ter varno polnjenje, praznjenje in shranjevanje LiPo baterij. Pridobili boste tudi znanje za odpravo motenj signala.",
+      "kategorija": "Delavnice",
+      "cena": 25,
+      "slika": "/images/elektronika-lipo.svg",
+      "razpolozljivost": true,
+      "prostaMesta": 8,
+      "trajanje": "2,5 uri",
+      "tezavnost": "Začetniki",
+      "tipZrakoplova": "Električni RC modeli",
+      "termin": "Petek, 5. 6. 2026 ob 17:30",
+      "lokacija": "Klubska delavnica Moškanjci",
+      "mentor": "Aleš Zupančič, tehnični vodja",
+      "vkljuceno": [
+        "Praktična vaja spajkanja XT60 konektorjev",
+        "Meritev notranje upornosti vaših baterij",
+        "Varnostni kontrolni seznam za ravnanje z LiPo"
+      ]
+    },
+    {
+      "id": "7",
+      "naziv": "Popravilo in ojačitev penastih modelov (EPO/EPP)",
+      "opis": "Ste pri trdem pristanku poškodovali trup ali krilo? Na delavnici se naučite ravnanja z vročo vodo, lepljenja s CA in PU lepili ter vstavljanja karbonskih ojačitev za dolgotrajno trdnost.",
+      "kategorija": "Delavnice",
+      "cena": 15,
+      "slika": "/images/rc-plane.webp",
+      "razpolozljivost": true,
+      "prostaMesta": 7,
+      "trajanje": "2 uri",
+      "tezavnost": "Vsi nivoji",
+      "tipZrakoplova": "Šolski RC trener (EPO)",
+      "termin": "Torek, 9. 6. 2026 ob 18:00",
+      "lokacija": "Klubska delavnica Moškanjci",
+      "mentor": "Miha Plajnšek, mentor modelarstva",
+      "vkljuceno": [
+        "Osnovna lepila, aktivator in ojačitveni trak",
+        "Pregled vašega prinesenega modela",
+        "Nasveti za zaščito nosu in podvozja"
+      ]
+    },
+    {
+      "id": "8",
+      "naziv": "Zimska izdelava tekmovalnega modela F5J",
+      "opis": "Večdnevna specializirana delavnica laminiranja karbonskih kril in nastavljanja telemetrije ter višinomera za kategorijo F5J. Primerna za modelarje z izkušnjami v gradnji.",
+      "kategorija": "Delavnice",
+      "cena": 140,
+      "slika": "/images/rc-plane.webp",
+      "razpolozljivost": false,
+      "prostaMesta": 0,
+      "trajanje": "Cel dan (6 ur)",
+      "tezavnost": "Napredni piloti",
+      "tipZrakoplova": "RC jadralec F5J",
+      "termin": "Sobota, 21. 11. 2026 ob 09:00",
+      "lokacija": "Klubska delavnica Moškanjci",
+      "mentor": "Janez Horvat, mojster gradnje",
+      "vkljuceno": [
+        "Delo z vakuumsko črpalko in epoksi smolo",
+        "Vgradnja serva in ožičenja v kompozitno krilo",
+        "Programiranje faz letenja (termika, hitrost, pristanek)"
+      ]
+    },
+    {
+      "id": "9",
+      "naziv": "Tandemski informativni polet z jadralnim letalom",
+      "opis": "Doživite tiho jadranje nad Ptujskim poljem, Dravskim jezerom in gričevjem Haloz v dvosedežnem jadralnem letalu. V ceno sta vključena vzlet z vitlom in spremstvo licenciranega inštruktorja.",
+      "kategorija": "Informativni poleti",
+      "cena": 110,
+      "slika": "/images/tandem-polet.svg",
+      "razpolozljivost": true,
+      "prostaMesta": 3,
+      "trajanje": "45 min",
+      "tezavnost": "Vsi nivoji",
+      "tipZrakoplova": "Dvosedežno jadralno letalo ASK-21",
+      "termin": "Nedelja, 31. 5. 2026 ob 10:00",
+      "lokacija": "Letališče Moškanjci",
+      "mentor": "Marko Novak, inštruktor jadralnega letenja",
+      "vkljuceno": [
+        "Kratka varnostna predpriprava na tleh",
+        "Vzlet z vitlom do višine približno 350 m",
+        "Panoramski polet nad Ptujem in okolico"
+      ]
+    },
+    {
+      "id": "10",
+      "naziv": "Daljši termični panoramski polet (60 minut)",
+      "opis": "Razširjen informativni polet v ugodnih termičnih pogojih z možnostjo kroženja v dviganjih nad Halozami. Ob ustreznih pogojih lahko pod nadzorom inštruktorja tudi sami primete krmilno palico.",
+      "kategorija": "Informativni poleti",
+      "cena": 180,
+      "slika": "/images/aeroklub.jpg",
+      "razpolozljivost": true,
+      "prostaMesta": 2,
+      "trajanje": "90 min",
+      "tezavnost": "Vsi nivoji",
+      "tipZrakoplova": "Dvosedežno jadralno letalo ASK-21",
+      "termin": "Sobota, 13. 6. 2026 ob 11:00",
+      "lokacija": "Letališče Moškanjci",
+      "mentor": "Tomaž Kovač, vodja šole jadranja",
+      "vkljuceno": [
+        "Vzlet z vitlom ali aerozaprego glede na razmere",
+        "Do 60 minut jadranja v termičnih tokovih",
+        "Spominsko potrdilo o prvem jadralnem poletu",
+        "Ogled hangarja in klubske flote"
+      ]
+    },
+    {
+      "id": "11",
+      "naziv": "Spoznavni RC polet za mlade in družine",
+      "opis": "Brezplačna spoznavna predstavitev za radovedne mlade in starše, ki želijo prvič preizkusiti radijsko voden letalski model. Varno letenje poteka izključno prek povezanega oddajnika mentorja.",
+      "kategorija": "Informativni poleti",
+      "cena": 0,
+      "slika": "/images/sola-letenja.svg",
+      "razpolozljivost": false,
+      "prostaMesta": 0,
+      "trajanje": "30 min",
+      "tezavnost": "Začetniki",
+      "tipZrakoplova": "Šolski RC trener (EPO)",
+      "termin": "Sobota, 6. 6. 2026 ob 15:00",
+      "lokacija": "Modelarska steza Moškanjci",
+      "mentor": "Miha Plajnšek, mentor modelarstva",
+      "vkljuceno": [
+        "Kratka razlaga osnovnih krmil",
+        "En šolski polet z mentorjem",
+        "Informacije o vpisu v modelarsko sekcijo"
+      ]
+    },
+    {
+      "id": "12",
+      "naziv": "Vikend vzletov z vitlom na stezi Moškanjci",
+      "opis": "Intenziven klubski vikend, namenjen treningu varnih vzletov z vitlom, šolskih krogov in natančnega pristajanja z zračnimi zavorami. Obvezna prisotnost na jutranjem sestanku pilotov.",
+      "kategorija": "Letalski dogodki",
+      "cena": 30,
+      "slika": "/images/vitlo-vzlet.svg",
+      "razpolozljivost": true,
+      "prostaMesta": 9,
+      "trajanje": "Cel dan (6 ur)",
+      "tezavnost": "Srednje zahtevno",
+      "tipZrakoplova": "Klubska jadralna letala",
+      "termin": "Sobota, 6. 6. 2026 ob 08:30",
+      "lokacija": "Letališče Moškanjci",
+      "mentor": "Marko Novak, vodja letenja",
+      "vkljuceno": [
+        "Organizacija vitla in pomoč pri pripravi steze",
+        "Radijska komunikacija in nadzor letenja",
+        "Osvežilni napitki na letališču"
+      ]
+    },
+    {
+      "id": "13",
+      "naziv": "Dan odprtih vrat Aerokluba Ptuj",
+      "opis": "Tradicionalno letalsko srečanje za širšo javnost z razstavo RC maket, demonstracijo 3D akrobacij, ogledom hangarjev in preizkusom brskalniškega simulatorja jadralnega letenja.",
+      "kategorija": "Letalski dogodki",
+      "cena": 0,
+      "slika": "/images/aeroklub.jpg",
+      "razpolozljivost": true,
+      "prostaMesta": 12,
+      "trajanje": "Cel dan (6 ur)",
+      "tezavnost": "Vsi nivoji",
+      "tipZrakoplova": "Vse klubske kategorije",
+      "termin": "Nedelja, 21. 6. 2026 ob 10:00",
+      "lokacija": "Letališče Moškanjci",
+      "mentor": "Ekipa Aerokluba Ptuj",
+      "vkljuceno": [
+        "Prost vstop za obiskovalce in družine",
+        "Vodeni ogled klubske delavnice in steze",
+        "Prikazni leti RC modelov in jadralnih letal"
+      ]
+    },
+    {
+      "id": "14",
+      "naziv": "Večerno letenje in nastavitev osvetlitve",
+      "opis": "Sproščeno poletno srečanje ob sončnem zahodu na stezi v Moškanjcih. Člani predstavljajo LED osvetljene RC modele ter izmenjujejo izkušnje s poleti v mirnem večernem zraku.",
+      "kategorija": "Letalski dogodki",
+      "cena": 20,
+      "slika": "/images/akrobacije-3d.svg",
+      "razpolozljivost": true,
+      "prostaMesta": 10,
+      "trajanje": "3 ure",
+      "tezavnost": "Srednje zahtevno",
+      "tipZrakoplova": "Osvetljeni električni RC modeli",
+      "termin": "Petek, 26. 6. 2026 ob 19:30",
+      "lokacija": "Modelarska steza Moškanjci",
+      "mentor": "Aleš Zupančič, tehnični vodja",
+      "vkljuceno": [
+        "Osvetljene pristajalne oznake na stezi",
+        "Tehnični nasveti za montažo LED trakov",
+        "Druženje ob zaključku dogodka"
+      ]
+    },
+    {
+      "id": "15",
+      "naziv": "Predpoletni tehnični pregled in registracija CAA",
+      "opis": "Jesenski pregled klubskih modelov pred zaključkom sezone ter pomoč pri urejanju evropske registracije operatorja brezpilotnih zrakoplovov (CAA). Idealno za nove člane brez izkušenj s predpisi.",
+      "kategorija": "Letalski dogodki",
+      "cena": 0,
+      "slika": "/images/elektronika-lipo.svg",
+      "razpolozljivost": true,
+      "prostaMesta": 11,
+      "trajanje": "2 uri",
+      "tezavnost": "Vsi nivoji",
+      "tipZrakoplova": "Vsi RC modeli nad 250 g",
+      "termin": "Sobota, 12. 9. 2026 ob 10:00",
+      "lokacija": "Klubska učilnica Moškanjci",
+      "mentor": "Tomaž Kovač, vodja varnosti",
+      "vkljuceno": [
+        "Kontrolni pregled težišča, servomotorjev in baterij",
+        "Voden postopek registracije na portalu CAA",
+        "Nalepke za označevanje modelov"
+      ]
+    },
+    {
+      "id": "16",
+      "naziv": "Klubsko tekmovanje RC jadralcev F3J / F5J",
+      "opis": "Prijateljsko klubsko tekmovanje v trajanju leta in natančnosti pristajanja na označeno tarčo. Tekmovanje poteka po poenostavljenih pravilih, primernih tudi za prve tekmovalne izkušnje.",
+      "kategorija": "Tekmovanja",
+      "cena": 25,
+      "slika": "/images/tekmovanje-f5j.svg",
+      "razpolozljivost": true,
+      "prostaMesta": 6,
+      "trajanje": "Cel dan (6 ur)",
+      "tezavnost": "Srednje zahtevno",
+      "tipZrakoplova": "RC jadralec F5J",
+      "termin": "Nedelja, 14. 6. 2026 ob 09:30",
+      "lokacija": "Modelarska steza Moškanjci",
+      "mentor": "Luka Vidmar, direktor tekmovanja",
+      "vkljuceno": [
+        "Startnina in uradno merjenje časa",
+        "Kroglično točkovanje pristankov na tarči",
+        "Malica za tekmovalce in priznanja za prve tri"
+      ]
+    },
+    {
+      "id": "17",
+      "naziv": "Regionalni pokal Ptuj v natančnem pristajanju",
+      "opis": "Odprto regijsko tekmovanje gostujočih aeroklubov v natančnem pristajanju z RC jadralnimi modeli. Ocenjujeta se varna priletna linija in oddaljenost nosu modela od središčne točke.",
+      "kategorija": "Tekmovanja",
+      "cena": 55,
+      "slika": "/images/tekmovanje-f5j.svg",
+      "razpolozljivost": true,
+      "prostaMesta": 4,
+      "trajanje": "Cel dan (6 ur)",
+      "tezavnost": "Napredni piloti",
+      "tipZrakoplova": "RC jadralci do 4 m razpona",
+      "termin": "Sobota, 4. 7. 2026 ob 09:00",
+      "lokacija": "Letališče Moškanjci",
+      "mentor": "Marko Novak, glavni sodnik",
+      "vkljuceno": [
+        "Sodoben elektronski sistem točkovanja",
+        "Pokali in medalje za zmagovalce",
+        "Topel obrok in prostor za pripravo modelov"
+      ]
+    },
+    {
+      "id": "18",
+      "naziv": "Mladinsko prvenstvo v metanju jadralnih modelov",
+      "opis": "Tekmovanje za osnovnošolce in srednješolce z enostavnimi modeli iz balze ali pene brez motornega pogona. Odlična priložnost za spoznavanje osnov letenja v tekmovalnem duhu.",
+      "kategorija": "Tekmovanja",
+      "cena": 15,
+      "slika": "/images/delavnica-balza.svg",
+      "razpolozljivost": false,
+      "prostaMesta": 0,
+      "trajanje": "3 ure",
+      "tezavnost": "Začetniki",
+      "tipZrakoplova": "Prostoleteči jadralni modeli (DLG/F1H)",
+      "termin": "Sobota, 20. 6. 2026 ob 10:00",
+      "lokacija": "Modelarska steza Moškanjci",
+      "mentor": "Miha Plajnšek, mentor modelarstva",
+      "vkljuceno": [
+        "Kratka delavnica za nastavitev modela pred startom",
+        "Merjenje časa leta in diplome za vse udeležence",
+        "Voda in sadna malica za mlade tekmovalce"
+      ]
+    }
+  ]
+}

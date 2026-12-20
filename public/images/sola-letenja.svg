@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Šola letenja Aeroklub Ptuj">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#132a4a"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#0f2f1e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <circle cx="620" cy="145" r="78" fill="url(#sun)"/>
+  <path d="M0 320 Q180 265 360 300 T800 285 L800 450 L0 450 Z" fill="#172536"/>
+  <rect x="0" y="340" width="800" height="110" fill="url(#ground)"/>
+  <polygon points="80,450 370,340 430,340 720,450" fill="#1e293b" opacity="0.9"/>
+  <line x1="400" y1="348" x2="400" y2="440" stroke="#f8fafc" stroke-width="4" stroke-dasharray="14 14" opacity="0.7"/>
+  <!-- Flight path arc -->
+  <path d="M120 275 Q300 130 560 155" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="8 8" opacity="0.7"/>
+  <!-- Trainer RC plane silhouette -->
+  <g transform="translate(470,150) rotate(-9)">
+    <path d="M-95 8 L70 -6 Q95 -8 105 -2 Q96 7 68 9 L-75 18 Z" fill="#f8fafc"/>
+    <path d="M-25 0 L25 -3 L10 -38 L-15 -34 Z" fill="#38bdf8"/>
+    <path d="M-88 8 L-108 -22 L-82 -20 L-68 6 Z" fill="#f59e0b"/>
+    <rect x="-40" y="3" width="38" height="4" rx="2" fill="#0284c7"/>
+    <line x1="104" y1="-20" x2="104" y2="16" stroke="#94a3b8" stroke-width="3"/>
+    <circle cx="104" cy="-2" r="4" fill="#f59e0b"/>
+  </g>
+  <!-- Grid overlay -->
+  <g stroke="#38bdf8" stroke-opacity="0.12" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="200" y1="0" x2="200" y2="340"/>
+    <line x1="400" y1="0" x2="400" y2="340"/>
+    <line x1="600" y1="0" x2="600" y2="340"/>
+  </g>
+  <rect x="28" y="28" width="230" height="36" rx="18" fill="#0f172a" fill-opacity="0.75" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="46" y="51" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">ŠOLA LETENJA · MOŠKANJCI</text>
+  <text x="32" y="422" font-family="JetBrains Mono, monospace" font-size="13" fill="#e2e8f0" opacity="0.85">TRAINER / UČITELJ–UČENEC · ALT MAX 120 m</text>
+</svg>
