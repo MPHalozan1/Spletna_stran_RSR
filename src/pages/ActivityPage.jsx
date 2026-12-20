@@ -1,9 +1,14 @@
-import { useEffect, useRef } from 'react';
+import { useCallback, useEffect, useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
 import '../styles/dejavnost.css';
 import rcPlaneImg from '../assets/rc-plane.webp';
+import { jeNapakaPreklica, pridobiStoritve } from '../api/servicesApi.js';
+import { EmptyState } from '../components/EmptyState.jsx';
+import { ErrorState } from '../components/ErrorState.jsx';
 import { Layout } from '../components/Layout.jsx';
-import { ROUTES } from '../context/routerContext.js';
-import { initDejavnosti } from '../lib/dejavnostController.js';
+import { LoadingState } from '../components/LoadingState.jsx';
+import { ServiceCard } from '../components/ServiceCard.jsx';
+import { ROUTES } from '../routes/routesConfig.js';
 
 const ALT_TEHNICNA_SKICA = ` [ Propeler in brezkrtačni motor ]
                                        |
@@ -19,15 +24,55 @@ const ALT_TEHNICNA_SKICA = ` [ Propeler in brezkrtačni motor ]
 
 export function ActivityPage() {
   const r = ROUTES.dejavnost;
-  const vsebnikRef = useRef(null);
+  const navigate = useNavigate();
+
+  const [storitve, setStoritve] = useState([]);
+  const [nalaganje, setNalaganje] = useState(true);
+  const [napaka, setNapaka] = useState('');
+  const [ponovniPoskus, setPonovniPoskus] = useState(0);
 
   useEffect(() => {
-    return initDejavnosti(vsebnikRef.current);
+    const controller = new AbortController();
+
+    async function naloziAktualne() {
+      setNalaganje(true);
+      setNapaka('');
+      try {
+        const podatki = await pridobiStoritve(controller.signal);
+        const razpolozljive = podatki.filter((s) => Boolean(s.razpolozljivost));
+        setStoritve(razpolozljive.slice(0, 6));
+      } catch (err) {
+        if (jeNapakaPreklica(err)) {
+          return;
+        }
+        setNapaka(
+          err?.response?.status
+            ? `Strežnik je vrnil napako (HTTP ${err.response.status}).`
+            : 'Ni mogoče vzpostaviti povezave z lokalnim REST API strežnikom (http://localhost:3001).'
+        );
+      } finally {
+        if (!controller.signal.aborted) {
+          setNalaganje(false);
+        }
+      }
+    }
+
+    naloziAktualne();
+
+    return () => {
+      controller.abort();
+    };
+  }, [ponovniPoskus]);
+
+  const ponovi = useCallback(() => {
+    setPonovniPoskus((n) => n + 1);
   }, []);
 
   return (
     <Layout
       badgeLabel={r.badgeLabel}
+      pageTitle={r.title}
+      pageDescription={r.description}
       headingId="dejavnost-glavni-naslov"
       headingText="Podrobnosti o dejavnosti: Od načrta do poleta"
       subtitleId="dejavnost-podnaslov"
@@ -167,14 +212,51 @@ export function ActivityPage() {
       </section>
 
       <section id="aktualne-dejavnosti">
-        <h2 id="naslov-aktualne-dejavnosti">
-          5. Aktualni dogodki, delavnice in prosti termini
-        </h2>
-        <p id="uvod-aktualne-dejavnosti">
-          Oglejte si prihajajoče delavnice, šolske termine in letalske dogodke
-          Aerokluba Ptuj ter rezervirajte svoje mesto.
-        </p>
-        <div id="dejavnosti-vsebnik" ref={vsebnikRef} />
+        <div className="sekcija-glava-akcija">
+          <div>
+            <h2 id="naslov-aktualne-dejavnosti">
+              5. Aktualni dogodki, delavnice in prosti termini
+            </h2>
+            <p id="uvod-aktualne-dejavnosti">
+              Spodaj je izbor trenutno razpoložljivih aktivnosti iz našega REST
+              API-ja. Celoten seznam z iskanjem in filtri vas čaka v katalogu
+              storitev.
+            </p>
+          </div>
+          <Link to="/storitve" className="gumb-primarni">
+            Vse storitve in filtri &rarr;
+          </Link>
+        </div>
+
+        {nalaganje ? (
+          <LoadingState sporocilo="Nalaganje prihajajočih aktivnosti..." />
+        ) : napaka ? (
+          <ErrorState
+            naslov="Aktivnosti ni bilo mogoče naložiti"
+            sporocilo={napaka}
+            onPonovi={ponovi}
+          />
+        ) : storitve.length === 0 ? (
+          <EmptyState
+            naslov="Trenutno ni prostih terminov"
+            sporocilo="Vse objavljene aktivnosti so trenutno zasedene."
+            gumbBesedilo="Oglej si celotno ponudbo"
+            onAkcija={() => navigate('/storitve')}
+          />
+        ) : (
+          <>
+            <div className="storitve-mreza">
+              {storitve.map((storitev) => (
+                <ServiceCard key={storitev.id} storitev={storitev} />
+              ))}
+            </div>
+            <div className="dejavnost-katalog-cta">
+              <Link to="/storitve" className="gumb-sekundarni">
+                Oglej si vseh 18 storitev, iskanje in razvrščanje &rarr;
+              </Link>
+            </div>
+          </>
+        )}
       </section>
     </Layout>
   );

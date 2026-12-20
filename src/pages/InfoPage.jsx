@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import '../styles/informacije.css';
 import { Layout } from '../components/Layout.jsx';
-import { ROUTES } from '../context/routerContext.js';
+import { ROUTES } from '../routes/routesConfig.js';
 import { initKalkulator } from '../lib/informacijeController.js';
 
 export function InfoPage() {
@@ -15,6 +15,8 @@ export function InfoPage() {
   return (
     <Layout
       badgeLabel={r.badgeLabel}
+      pageTitle={r.title}
+      pageDescription={r.description}
       headingId="informacije-glavni-naslov"
       headingText="Praktične informacije za člane in obiskovalce"
       subtitleId="informacije-podnaslov"

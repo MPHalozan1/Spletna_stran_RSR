@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Seminar termičnega jadranja">
+  <defs>
+    <linearGradient id="skyS" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#17253a"/>
+    </linearGradient>
+    <linearGradient id="therm" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#skyS)"/>
+  <!-- Rising thermal column -->
+  <rect x="270" y="95" width="120" height="270" fill="url(#therm)"/>
+  <g stroke="#f59e0b" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M300 320 L300 185 M288 200 L300 182 L312 200"/>
+    <path d="M330 295 L330 140 M318 155 L330 137 L342 155"/>
+    <path d="M360 320 L360 195 M348 210 L360 192 L372 210"/>
+  </g>
+  <!-- Cumulus cloud above thermal -->
+  <g fill="#e2e8f0" opacity="0.88">
+    <ellipse cx="330" cy="95" rx="90" ry="28"/>
+    <ellipse cx="290" cy="80" rx="50" ry="26"/>
+    <ellipse cx="360" cy="76" rx="56" ry="30"/>
+  </g>
+  <!-- Sinking air column -->
+  <g stroke="#38bdf8" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8">
+    <path d="M560 140 L560 285 M548 270 L560 288 L572 270"/>
+    <path d="M600 165 L600 310 M588 295 L600 313 L612 295"/>
+  </g>
+  <!-- Ground -->
+  <path d="M0 365 Q250 340 480 365 T800 355 L800 450 L0 450 Z" fill="#1e293b"/>
+  <rect x="28" y="28" width="248" height="36" rx="18" fill="#0f172a" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.6"/>
+  <text x="46" y="51" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">SEMINAR · TERMIKA &amp; VREME</text>
+  <text x="275" y="392" font-family="JetBrains Mono, monospace" font-size="13" fill="#f59e0b">TOPLI TOK ↑ (+2.5 m/s)</text>
+  <text x="515" y="392" font-family="JetBrains Mono, monospace" font-size="13" fill="#38bdf8">SPUSTNI TOK ↓</text>
+</svg>

@@ -1,24 +1,37 @@
 import { useEffect, useRef, useState } from 'react';
-import { ROUTE_LIST, useRouter } from '../context/routerContext.js';
+import { Link, NavLink } from 'react-router-dom';
 import { useTheme } from '../context/themeContext.js';
-import { Link } from './Link.jsx';
+import { NAV_ROUTES } from '../routes/routesConfig.js';
 
 export function Layout({
   badgeLabel,
+  pageTitle,
+  pageDescription,
   headingId,
   headingText,
   subtitleId,
   subtitleText,
   mainId = 'glavna-vsebina',
-  footerCtaTo,
-  footerCtaText,
+  footerCtaTo = '/kontakt',
+  footerCtaText = 'Stopite v stik z nami',
   children,
 }) {
-  const { route } = useRouter();
   const { tema, nastaviTemo } = useTheme();
   const [meniOdprt, setMeniOdprt] = useState(false);
   const mainRef = useRef(null);
   const meniStikaloRef = useRef(null);
+
+  useEffect(() => {
+    if (pageTitle) {
+      document.title = pageTitle;
+    }
+    if (pageDescription) {
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) {
+        metaDesc.setAttribute('content', pageDescription);
+      }
+    }
+  }, [pageTitle, pageDescription]);
 
   useEffect(() => {
     if (!meniOdprt) {
@@ -111,21 +124,18 @@ export function Layout({
           </div>
 
           <ul className="nav-seznam">
-            {ROUTE_LIST.map((r) => {
-              const isActive = route.key === r.key;
-              return (
-                <li key={r.key}>
-                  <Link
-                    to={r.path}
-                    aria-current={isActive ? 'page' : undefined}
-                    className={isActive ? 'aktiven' : undefined}
-                    onClick={() => setMeniOdprt(false)}
-                  >
-                    {r.navLabel}
-                  </Link>
-                </li>
-              );
-            })}
+            {NAV_ROUTES.map((r) => (
+              <li key={r.key}>
+                <NavLink
+                  to={r.path}
+                  end={Boolean(r.end)}
+                  className={({ isActive }) => (isActive ? 'aktiven' : undefined)}
+                  onClick={() => setMeniOdprt(false)}
+                >
+                  {r.navLabel}
+                </NavLink>
+              </li>
+            ))}
           </ul>
         </div>
       </nav>
@@ -151,20 +161,19 @@ export function Layout({
         <div className="vsebnik noga-notranjost">
           <nav className="noga-navigacija" aria-label="Spodnja navigacija">
             <ul className="noga-seznam">
-              {ROUTE_LIST.map((r) => {
-                const isActive = route.key === r.key;
-                return (
-                  <li key={r.key}>
-                    <Link
-                      to={r.path}
-                      aria-current={isActive ? 'page' : undefined}
-                      className={isActive ? 'aktiven' : undefined}
-                    >
-                      {r.navLabel}
-                    </Link>
-                  </li>
-                );
-              })}
+              {NAV_ROUTES.map((r) => (
+                <li key={r.key}>
+                  <NavLink
+                    to={r.path}
+                    end={Boolean(r.end)}
+                    className={({ isActive }) =>
+                      isActive ? 'aktiven' : undefined
+                    }
+                  >
+                    {r.navLabel}
+                  </NavLink>
+                </li>
+              ))}
             </ul>
           </nav>
           <p className="noga-avtorske">

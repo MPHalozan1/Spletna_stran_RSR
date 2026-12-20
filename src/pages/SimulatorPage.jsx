@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import '../styles/simulator.css';
 import { Layout } from '../components/Layout.jsx';
-import { ROUTES } from '../context/routerContext.js';
+import { ROUTES } from '../routes/routesConfig.js';
 import { initSimulator } from '../lib/simulatorController.js';
 
 export function SimulatorPage() {
@@ -15,6 +15,8 @@ export function SimulatorPage() {
   return (
     <Layout
       badgeLabel={r.badgeLabel}
+      pageTitle={r.title}
+      pageDescription={r.description}
       headingId="simulator-glavni-naslov"
       headingText="Simulator jadralnega letenja – Moškanjci"
       subtitleId="simulator-podnaslov"

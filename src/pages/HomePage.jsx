@@ -2,8 +2,8 @@ import '../styles/index.css';
 import aeroklubImg from '../assets/aeroklub.jpg';
 import { GreetingClock } from '../components/GreetingClock.jsx';
 import { Layout } from '../components/Layout.jsx';
-import { Link } from '../components/Link.jsx';
-import { ROUTES } from '../context/routerContext.js';
+import { Link } from 'react-router-dom';
+import { ROUTES } from '../routes/routesConfig.js';
 
 export function HomePage() {
   const r = ROUTES.domov;
@@ -11,6 +11,8 @@ export function HomePage() {
   return (
     <Layout
       badgeLabel={r.badgeLabel}
+      pageTitle={r.title}
+      pageDescription={r.description}
       headingId="domov-glavni-naslov"
       headingText="Modelarska sekcija Aerokluba Ptuj - RC Letala"
       subtitleId="domov-podnaslov"
@@ -37,18 +39,18 @@ export function HomePage() {
 
             <div id="uvodni-cta-sklop">
               <Link
-                to="/kontakt"
+                to="/storitve"
                 id="glavni-cta-gumb"
                 className="gumb-primarni"
               >
-                Prijava na preizkusni polet
+                Oglej si ponudbo storitev
               </Link>
               <Link
-                to="/dejavnost"
+                to="/kontakt"
                 id="sekundarni-cta-gumb"
                 className="gumb-sekundarni"
               >
-                Razišči delavnice in modele
+                Prijava na preizkusni polet
               </Link>
             </div>
           </div>
@@ -120,10 +122,24 @@ export function HomePage() {
             <strong>Hitre povezave do pomembnih informacij</strong>
           </legend>
           <ul id="seznam-povabilo">
+            <li id="povezava-element-storitve">
+              Raziščite celoten katalog in poiščite svoj termin:{' '}
+              <Link to="/storitve" id="povezava-storitve">
+                ponudba tečajev, delavnic, poletov in tekmovanj
+              </Link>
+              .
+            </li>
             <li id="povezava-element-1">
               Preberite več o tem, kako poteka{' '}
               <Link to="/dejavnost" id="povezava-dejavnost">
                 gradnja modelov in šola letenja
+              </Link>
+              .
+            </li>
+            <li id="povezava-element-o-klubu">
+              Spoznajte našo zgodovino, opremo in mentorje na strani{' '}
+              <Link to="/o-klubu" id="povezava-o-klubu">
+                O klubu – Modelarska sekcija Aerokluba Ptuj
               </Link>
               .
             </li>

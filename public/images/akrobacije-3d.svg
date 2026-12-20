@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Akrobatsko 3D in F3A letenje">
+  <defs>
+    <linearGradient id="skyA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="60%" stop-color="#172540"/>
+      <stop offset="100%" stop-color="#2b1e36"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#skyA)"/>
+  <!-- Aerobatic loop ribbon -->
+  <path d="M90 310 C220 310 340 270 390 190 C445 100 325 65 280 145 C235 225 360 315 530 245 C620 208 665 150 700 115" fill="none" stroke="#f59e0b" stroke-width="5" stroke-dasharray="10 8" opacity="0.85"/>
+  <!-- Smoke trail glow -->
+  <path d="M530 245 C610 212 655 158 688 126" fill="none" stroke="#38bdf8" stroke-width="10" stroke-linecap="round" opacity="0.35"/>
+  <!-- 3D aerobatic plane -->
+  <g transform="translate(650,145) rotate(-42)">
+    <path d="M-75 0 L68 -4 L80 0 L68 5 L-75 9 Z" fill="#f8fafc"/>
+    <polygon points="8,-4 -14,-56 12,-52 30,-4" fill="#f43f5e"/>
+    <polygon points="8,6 -12,56 12,52 30,6" fill="#38bdf8"/>
+    <polygon points="-64,0 -82,-26 -68,-26 -50,0" fill="#f59e0b"/>
+  </g>
+  <rect x="28" y="28" width="235" height="36" rx="18" fill="#0f172a" fill-opacity="0.85" stroke="#f43f5e" stroke-opacity="0.7"/>
+  <text x="46" y="51" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#f43f5e">AKROBACIJE · 3D &amp; F3A</text>
+  <text x="32" y="422" font-family="JetBrains Mono, monospace" font-size="13" fill="#e2e8f0" opacity="0.85">LUPING, VALJAK, HOVER IN NATANČNA KONTROLA</text>
+</svg>

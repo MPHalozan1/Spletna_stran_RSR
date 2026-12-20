@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import '../styles/kontakt.css';
 import { Layout } from '../components/Layout.jsx';
-import { ROUTES } from '../context/routerContext.js';
+import { ROUTES } from '../routes/routesConfig.js';
 import { initKontaktniObrazec } from '../lib/kontaktController.js';
 
 export function ContactPage() {
@@ -16,6 +16,8 @@ export function ContactPage() {
   return (
     <Layout
       badgeLabel={r.badgeLabel}
+      pageTitle={r.title}
+      pageDescription={r.description}
       headingId="kontakt-glavni-naslov"
       headingText="Kontakt in prijava na preizkusni polet"
       subtitleId="kontakt-podnaslov"
